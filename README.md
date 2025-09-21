@@ -48,7 +48,7 @@ I enjoy turning ideas into **elegant, responsive, and user-friendly web applicat
 
 ## 🎀 Fun Facts & Personal Touch
 
-* ☕ I'm a proud frontend girlie — give me Python and a cup of coffee and I'm good!
+* ☕ I'm a proud backend girlie — give me Python and a cup of coffee and I'm good!
 * ✨ I love building interfaces that feel beautiful, clean, and intuitive.
 * 💖 I'm currently growing my backend skills while keeping UI/UX first.
 * 📚 Always learning: from Git tips to full-stack projects!
