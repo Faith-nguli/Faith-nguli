@@ -42,7 +42,7 @@ I enjoy turning ideas into **elegant, responsive, and user-friendly web applicat
 * 💼 **LinkedIn**: [Faith Nguli](https://www.linkedin.com/in/faith-nguli-0a351b356/)
 * 💻 **GitHub**: [Faith-nguli](https://github.com/Faith-nguli)
 * 📧 **Email**: [faithnguli33@gmail.com](mailto:faithnguli33@gmail.com)
-* 📱 **Phone**: +254 746 263 984
+* 📱 **Phone**: +254 705 356 764
 
 ---
 
